@@ -1,4 +1,4 @@
-# 🐾 Puma Sales Analysis Dashboard – Excel Project
+#  Puma Sales Analysis Dashboard – Excel Project
 
 ## 📊 Project Overview
 This project focuses on analyzing Puma sales data using Microsoft Excel. An interactive dashboard was created to understand sales performance, operating profit, product performance, and regional sales trends.
